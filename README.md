@@ -40,16 +40,22 @@ Incluye un frontend funcional que consume el servicio utilizando Axios.
 
 1. Instalar dependencias:
 
-´´´ npm install ´´´
+´´´ 
+npm install 
+´´´
 
 
 2. Ejecutar el servidor:
 
-´´´ npm run start ´´´
+´´´ 
+npm run start 
+´´´
 
 3. Abrir en el navegador:
 
-´´´ http://localhost:3000 ´´´
+´´´
+http://localhost:3000 
+´´´
 
 ---
 
@@ -60,3 +66,4 @@ Incluye un frontend funcional que consume el servicio utilizando Axios.
 - public/ → Frontend (HTML, CSS y JS)
 
 ---
+
